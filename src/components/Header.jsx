@@ -1,21 +1,40 @@
-import React from 'react'
-import { useContext } from 'react'
-import { ThemeContext } from '../context/ThemeContext';
-import { MdDarkMode } from "react-icons/md";
 
-export default function Header() {
-    const {theme,setTheme}=useContext(ThemeContext);
-    const handleTheme=()=>{
-        setTheme(!theme)
-    }
+import React, { useContext } from "react";
+import { ThemeContext } from "../context/ThemeContext";
+import { MdDarkMode } from "react-icons/md";
+import { FaBars } from "react-icons/fa";
+
+export default function Header({ onMenuClick }) {
+    const { theme, setTheme } = useContext(ThemeContext);
+
     return (
-        <div className='flex flex-col md:flex-row justify-between m-5'>
-            <h1 className='font-bold text-xl'>Product Recommendation AI</h1>
-            <div className='flex flex-row gap-2'>
-                {theme?<p>Dark</p>:<p>Light</p>}
-                 <button onClick={handleTheme} className='cursor-pointer'><MdDarkMode /></button>
+        <div className="flex flex-row items-center justify-between gap-3 p-4 md:m-5">
+
+            <div className="flex items-center gap-3">
+                {/* Mobile hamburger */}
+                <button
+                    onClick={onMenuClick}
+                    className="md:hidden text-2xl cursor-pointer"
+                >
+                    <FaBars />
+                </button>
+
+                <h1 className="font-bold text-lg md:text-xl">
+                    Product Recommendation AI
+                </h1>
             </div>
-           
+
+            <div className="flex items-center gap-2 shrink-0">
+                <p>{theme ? "Dark" : "Light"}</p>
+
+                <button
+                    onClick={() => setTheme(!theme)}
+                    className="cursor-pointer text-xl"
+                >
+                    <MdDarkMode />
+                </button>
+            </div>
+
         </div>
-    )
+    );
 }
