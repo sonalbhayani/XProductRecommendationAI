@@ -1,0 +1,273 @@
+
+{
+  "recommendations": [
+    {
+      "id": 1,
+      "category": "Jeans",
+      "keywords": [
+        "jeans",
+        "denim",
+        "men jeans",
+        "women jeans",
+        "slim fit jeans",
+        "regular fit jeans"
+      ],
+      "description": "I can help you find the best jeans based on your budget.",
+      "products": [
+        {
+          "id": 101,
+          "name": "Slim Fit Jeans",
+          "brand": "Levis",
+          "price": 1299,
+          "features": [
+            "Slim fit design",
+            "Stretchable fabric",
+            "Cotton denim",
+            "Casual wear"
+          ],
+          "recommendation": "Best for everyday casual wear."
+        },
+        {
+          "id": 102,
+          "name": "Regular Fit Jeans",
+          "brand": "Wrangler",
+          "price": 999,
+          "features": [
+            "Regular fit",
+            "Comfortable fabric",
+            "Durable material",
+            "Classic design"
+          ],
+          "recommendation": "Best affordable everyday jeans."
+        },
+        {
+          "id": 103,
+          "name": "Straight Fit Jeans",
+          "brand": "Lee",
+          "price": 1499,
+          "features": [
+            "Straight fit",
+            "Premium denim",
+            "Comfortable",
+            "Modern design"
+          ],
+          "recommendation": "Best for a stylish casual look."
+        },
+        {
+          "id": 104,
+          "name": "Premium Denim Jeans",
+          "brand": "Pepe Jeans",
+          "price": 2499,
+          "features": [
+            "Premium fabric",
+            "Slim fit",
+            "Stylish design",
+            "High durability"
+          ],
+          "recommendation": "Best premium denim option."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Smartphone",
+      "keywords": [
+        "smartphone",
+        "mobile",
+        "phone",
+        "android phone",
+        "iphone",
+        "mobile phone"
+      ],
+      "description": "I can help you find a smartphone according to your budget and requirements.",
+      "products": [
+        {
+          "id": 201,
+          "name": "Samsung Galaxy M Series",
+          "brand": "Samsung",
+          "price": 14999,
+          "features": [
+            "AMOLED display",
+            "Good camera",
+            "Long battery life",
+            "Android operating system"
+          ],
+          "recommendation": "Best for daily use and entertainment."
+        },
+        {
+          "id": 202,
+          "name": "OnePlus Nord",
+          "brand": "OnePlus",
+          "price": 22999,
+          "features": [
+            "Fast charging",
+            "Smooth display",
+            "Good performance",
+            "Modern design"
+          ],
+          "recommendation": "Best for performance and multitasking."
+        },
+        {
+          "id": 203,
+          "name": "Samsung Galaxy A Series",
+          "brand": "Samsung",
+          "price": 29999,
+          "features": [
+            "Super AMOLED display",
+            "High quality camera",
+            "Good battery",
+            "Premium design"
+          ],
+          "recommendation": "Best for display and photography."
+        },
+        {
+          "id": 204,
+          "name": "iPhone",
+          "brand": "Apple",
+          "price": 59999,
+          "features": [
+            "iOS operating system",
+            "Excellent camera",
+            "Premium performance",
+            "Long software support"
+          ],
+          "recommendation": "Best premium smartphone option."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Laptop",
+      "keywords": [
+        "laptop",
+        "notebook",
+        "gaming laptop",
+        "office laptop",
+        "student laptop",
+        "computer"
+      ],
+      "description": "I can help you choose a laptop for programming, office work, study, or gaming.",
+      "products": [
+        {
+          "id": 301,
+          "name": "Lenovo IdeaPad",
+          "brand": "Lenovo",
+          "price": 45999,
+          "features": [
+            "Intel processor",
+            "8GB RAM",
+            "512GB SSD",
+            "Lightweight design"
+          ],
+          "recommendation": "Best for students and everyday tasks."
+        },
+        {
+          "id": 302,
+          "name": "Dell Inspiron",
+          "brand": "Dell",
+          "price": 54999,
+          "features": [
+            "Intel processor",
+            "16GB RAM",
+            "512GB SSD",
+            "Full HD display"
+          ],
+          "recommendation": "Best for office work and multitasking."
+        },
+        {
+          "id": 303,
+          "name": "HP Pavilion",
+          "brand": "HP",
+          "price": 62999,
+          "features": [
+            "High performance processor",
+            "16GB RAM",
+            "512GB SSD",
+            "Full HD display"
+          ],
+          "recommendation": "Best for development and productivity."
+        },
+        {
+          "id": 304,
+          "name": "ASUS Gaming Laptop",
+          "brand": "ASUS",
+          "price": 79999,
+          "features": [
+            "Dedicated graphics",
+            "16GB RAM",
+            "1TB SSD",
+            "High refresh rate display"
+          ],
+          "recommendation": "Best for gaming and graphics-intensive work."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "T-Shirt",
+      "keywords": [
+        "tshirt",
+        "t-shirt",
+        "shirt",
+        "cotton t-shirt",
+        "oversized t-shirt",
+        "polo t-shirt"
+      ],
+      "description": "I can help you find comfortable and stylish T-shirts within your budget.",
+      "products": [
+        {
+          "id": 401,
+          "name": "Cotton T-Shirt",
+          "brand": "Puma",
+          "price": 499,
+          "features": [
+            "Cotton fabric",
+            "Breathable material",
+            "Regular fit",
+            "Casual wear"
+          ],
+          "recommendation": "Best for daily casual wear."
+        },
+        {
+          "id": 402,
+          "name": "Polo T-Shirt",
+          "brand": "US Polo Assn.",
+          "price": 899,
+          "features": [
+            "Polo collar",
+            "Premium fabric",
+            "Comfortable fit",
+            "Stylish design"
+          ],
+          "recommendation": "Best for smart casual occasions."
+        },
+        {
+          "id": 403,
+          "name": "Oversized T-Shirt",
+          "brand": "H&M",
+          "price": 699,
+          "features": [
+            "Oversized fit",
+            "Soft fabric",
+            "Trendy design",
+            "Comfortable"
+          ],
+          "recommendation": "Best for relaxed streetwear style."
+        },
+        {
+          "id": 404,
+          "name": "Premium Printed T-Shirt",
+          "brand": "Adidas",
+          "price": 1499,
+          "features": [
+            "Premium cotton",
+            "Printed design",
+            "Durable material",
+            "Modern fit"
+          ],
+          "recommendation": "Best for premium casual styling."
+        }
+      ]
+    }
+  ]
+}
