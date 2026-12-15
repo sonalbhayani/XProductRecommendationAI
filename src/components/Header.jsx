@@ -8,7 +8,7 @@ export default function Header({ onMenuClick }) {
     const { theme, setTheme } = useContext(ThemeContext);
 
     return (
-        <div className="flex flex-row items-center justify-between gap-3 p-4 md:m-5">
+        <header className="flex flex-row items-center justify-between gap-3 p-4 md:m-5">
 
             <div className="flex items-center gap-3">
                 {/* Mobile hamburger */}
@@ -35,6 +35,6 @@ export default function Header({ onMenuClick }) {
                 </button>
             </div>
 
-        </div>
+        </header>
     );
 }
