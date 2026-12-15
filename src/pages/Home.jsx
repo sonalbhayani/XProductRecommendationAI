@@ -71,7 +71,7 @@ export default function Home() {
         if (!budget) {
             addMessage(
                 "bot",
-                "Please select your budget EX. (5000 - 10000, 10000 - 20000, 20000 - 50000)"
+                "Sorry, I did not understand your query!"
             );
             return;
         }
@@ -84,7 +84,7 @@ export default function Home() {
         if (recommendations.length === 0) {
             addMessage(
                 "bot",
-                "Sorry, no matching products found in this budget. Please try another budget range."
+                "Sorry, I did not understand your query!"
             );
             return;
         }
