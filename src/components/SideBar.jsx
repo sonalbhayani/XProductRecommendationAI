@@ -4,6 +4,7 @@ import { CiChat1 } from "react-icons/ci";
 import { FaRocketchat } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
 import { ThemeContext } from "../context/ThemeContext";
+import { Link } from "react-router-dom";
 
 export default function SideBar({ closeSidebar = () => {} }) {
     const navigate = useNavigate();
@@ -17,9 +18,7 @@ export default function SideBar({ closeSidebar = () => {} }) {
     } = useContext(ThemeContext);
 
     const handleClick = (type) => {
-        if (type === "prev") {
-            navigate("/history");
-        } else {
+         
             if (chat.length > 0) {
                 setConversations((prev) => [
                     ...prev,
@@ -36,7 +35,7 @@ export default function SideBar({ closeSidebar = () => {} }) {
             setSelectedProduct(null);
 
             navigate("/");
-        }
+        
 
         closeSidebar();
     };
@@ -59,12 +58,13 @@ export default function SideBar({ closeSidebar = () => {} }) {
             </div>
 
             <div className="bg-gray-300 mt-5 p-4 rounded text-center">
-                <button
-                    onClick={() => handleClick("prev")}
+               <Link
+                    to="/history"
+                    onClick={closeSidebar}
                     className="cursor-pointer"
                 >
                     Previous Suggestions
-                </button>
+                </Link>
             </div>
 
         </div>
