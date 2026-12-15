@@ -240,11 +240,7 @@ export default function Home() {
                                 ? "bg-gray-900 text-white"
                                 : "bg-white text-black"
                         }`}
-                        placeholder={
-                            stage === "product"
-                                ? "What product are you looking for?"
-                                : "Enter your budget (e.g. 10000 - 20000)"
-                        }
+                        placeholder="Please tell me about your query!"
                         onChange={(e) => setInput(e.target.value)}
                     />
 
