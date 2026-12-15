@@ -47,12 +47,16 @@ export default function SideBar({ closeSidebar = () => {} }) {
 
                 <CiChat1 size={35} className="text-red-500 shrink-0" />
 
-                <button
-                    onClick={() => handleClick("new")}
+               <Link
+                    to="/"
+                    onClick={(e) => {
+                        e.preventDefault();
+                        handleClick("new");
+                    }}
                     className="font-bold cursor-pointer text-sm"
                 >
                     Want new suggestion?
-                </button>
+                </Link>
 
                 <FaRocketchat />
             </div>
